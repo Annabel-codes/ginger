@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+
+    height: 100vh;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.run{
+    /* margin: 0 auto; */
+    width:25%;
+    background-color: blueviolet;
+    display: flex;
+    flex-direction: column;
+
+}
+input{
+    /* border: 0; */
+    outline: 0;
+    padding:15px 8px 5px ;
+}
+.bholder{
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+}
+button{
+    font-size: 15px;
+    border: 0;
+    width: 60px;
+    padding: 10px 15px ;
+    cursor: pointer;
+    border-radius:2px ;
+    background-color: #aaa;
+}
+.two{
+    flex-grow: 0.87;
+}
